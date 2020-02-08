@@ -8,16 +8,16 @@ Chaque classe que vous créez qui a besoin d'un fonctionnement graphique doivent
 
 Update doit servir au fonctionnement logique de l'élément (lecture des entrées clavier, mise à jour des positions, vitesses, etc). Render doit servir à afficher l'élément sans modifier ses données non graphiques. Il est important de faire la distinction entre les données et l'affichage. Par exemple, il ne faut éviter de déterminer la position du joueur avec un entier représentant sa position en pixels. Utilisez plutôt un float qui sera converti en entier en pixels à l'affichage.
 
-#AppLoader
+# AppLoader
 
-AppLoader permet de charger les ressources.
+AppLoader permet de charger les ressources.<br><br>
 `AppFont loadFont(String filename, int type, int size)`<br>
 `AppPicture loadPicture(String filename)`<br>
-`AppAudio loadAudio(String filename)`<br>
+`AppAudio loadAudio(String filename)`
 <br><br>
 Exemples :<br>
 `Image img = AppLoader.loadPicture("/images/nomDuJeu/monImage.png");`<br>
-`Font scoreFont = AppLoader.loadFont("/fonts/vt323.ttf", AppFont.BOLD, 48);`<br>
+`Font scoreFont = AppLoader.loadFont("/fonts/vt323.ttf", AppFont.BOLD, 48);`
 
 # AppInput
 
