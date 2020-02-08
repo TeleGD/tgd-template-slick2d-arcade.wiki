@@ -8,6 +8,17 @@ Chaque classe que vous créez qui a besoin d'un fonctionnement graphique doivent
 
 Update doit servir au fonctionnement logique de l'élément (lecture des entrées clavier, mise à jour des positions, vitesses, etc). Render doit servir à afficher l'élément sans modifier ses données non graphiques. Il est important de faire la distinction entre les données et l'affichage. Par exemple, il ne faut éviter de déterminer la position du joueur avec un entier représentant sa position en pixels. Utilisez plutôt un float qui sera converti en entier en pixels à l'affichage.
 
+#AppLoader
+
+AppLoader permet de charger les ressources.
+`AppFont loadFont(String filename, int type, int size)`<br>
+`AppPicture loadPicture(String filename)`<br>
+`AppAudio loadAudio(String filename)`<br>
+<br><br>
+Exemples :<br>
+`Image img = AppLoader.loadPicture("/images/nomDuJeu/monImage.png");`<br>
+`Font scoreFont = AppLoader.loadFont("/fonts/vt323.ttf", AppFont.BOLD, 48);`<br>
+
 # AppInput
 
 AppInput permet de gérer les entrées de la bornée d'arcade, c'est-à-dire de lire les données de la manette et du clavier. **N'utilisez pas les fonctions d'Input de Slick.** AppInput a pour particularité de simuler les axes des stick analogique avec le clavier.
